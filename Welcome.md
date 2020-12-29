@@ -1,6 +1,6 @@
 Welcome to the Blindness Resources Repository
 
-Within this site, members of the blind community which includes, those who are  blind, doctors who serve the blind community and friends and famly of the blind can find resources that enable the blind to live an active and fulfilling life.  
+Within this site, members of the blind community which includes, those who are  blind, doctors who serve the blind and friends and family of the blind can find resources that enable the blind to live an active and fulfilling life.  
 
 There is a gap in the blindness community which  is  the lack of understanding of what being blind means and the resources available for those of us  who are blind to lead a fulfilling life. This repository is meant to address this gap. The impact will be to reduce the frustration that members of the blind community have when  dealing with and living with the blind lifestyle.
 
@@ -12,7 +12,7 @@ I am blind but not an expert in blindness, and each day I learn about what addit
 
 Inclusion of any service in this directory is not meant to be taken as an explicit or implicit endorsement of the resource.  The resources on this site are geared towards those who live in the United States.
 
-Mind-set going through this site 
+
 Going through this site may be overwhelming and the information on this page is meant to help users of this site maintain a positive attitude.  In the end it is your choice on how to react to being blind.  It also provides a list of items to be aware of when working with organizations that serve the blind.
 
 What does it mean to be blind?
