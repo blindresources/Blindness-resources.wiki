@@ -12,7 +12,8 @@ I am blind but not an expert in blindness, and each day I learn about what addit
 
 Inclusion of any service in this directory is not meant to be taken as an explicit or implicit endorsement of the resource.  The resources on this site are geared towards those who live in the United States.
 
-Mind-set going through this site 
+
+[Mind Set](https://github.com/blindresources/Blindness-resources/wiki/Mind-Set)
 Going through this site may be overwhelming and the information on this page is meant to help users of this site maintain a positive attitude.  In the end it is your choice on how to react to being blind.  
 
 What to watch out for
