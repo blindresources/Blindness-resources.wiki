@@ -19,7 +19,7 @@ Going through this site may be overwhelming and the information on this page is 
 What to watch out for
 Provide a list of items to be aware of when working with organizations that serve the blind.
 
-What does it mean to be blind?
+[[https://github.com/blindresources/Blindness-resources/wiki/What-does-it-Mean-to-be-Blind][What Does it Mean to be Blind?]]
 Blind does not always mean total darkness.  This page will help provide more details on the range of visual acuity that is considered  to put one in the category of being blind.   The information on this page is an over simplification of what it is meant to be blind.  For the legal definition, work with your eye doctor.  
 
 [National Resources](https://github.com/blindresources/Blindness-resources/wiki/National-Blind-Organizations-in-the-United-States)
