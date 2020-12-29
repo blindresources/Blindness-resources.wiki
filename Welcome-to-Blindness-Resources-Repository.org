@@ -13,7 +13,7 @@ I am blind but not an expert in blindness, and each day I learn about what addit
 Inclusion of any service in this directory is not meant to be taken as an explicit or implicit endorsement of the resource.  The resources on this site are geared towards those who live in the United States.
 
 
-[[https://github.com/blindresources/Blindness-resources/wiki/Mind-Set][Mind Set]]
+[[https://github.com/blindresources/Blindness-resources/wiki/Mind-Set][** Mind Set]]
 Going through this site may be overwhelming and the information on this page is meant to help users of this site maintain a positive attitude.  In the end it is your choice on how to react to being blind.  
 
 [[https://github.com/blindresources/Blindness-resources/wiki/What-to-watch-out-for][What to Watch Out For ]]
@@ -25,7 +25,7 @@ Blind does not always mean total darkness.  This page will help provide more det
 [[https://github.com/blindresources/Blindness-resources/wiki/National-Blind-Organizations-in-the-United-States][National Resources]]
 A list of  organizations that provide support, social, advocacy and outdoor/ sports   activities to those living in the United States.  Some of these organizations may have  affiliates in different states and regions.
 
-Local and Regional Organizations 
+[[https://github.com/blindresources/Blindness-resources/wiki/Local-Resources][Local and Regional Organizations ]]
 A list of groups that provide support, social,  advocacy and outdoor / sports activities within a specific state / region.  On this page there will be links for each state /  region within the United states.  These pages will not include links to affiliates of National Organizations within each state and to locate these affiliates please go to that organizations page 
 
 Accessible Technologies 
