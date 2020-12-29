@@ -12,8 +12,11 @@ I am blind but not an expert in blindness, and each day I learn about what addit
 
 Inclusion of any service in this directory is not meant to be taken as an explicit or implicit endorsement of the resource.  The resources on this site are geared towards those who live in the United States.
 
+Mind-set going through this site 
+Going through this site may be overwhelming and the information on this page is meant to help users of this site maintain a positive attitude.  In the end it is your choice on how to react to being blind.  
 
-Going through this site may be overwhelming and the information on this page is meant to help users of this site maintain a positive attitude.  In the end it is your choice on how to react to being blind.  It also provides a list of items to be aware of when working with organizations that serve the blind.
+What to watch out for
+Provide a list of items to be aware of when working with organizations that serve the blind.
 
 What does it mean to be blind?
 Blind does not always mean total darkness.  This page will help provide more details on the range of visual acuity that is considered  to put one in the category of being blind.   The information on this page is an over simplification of what it is meant to be blind.  For the legal definition, work with your eye doctor.  
