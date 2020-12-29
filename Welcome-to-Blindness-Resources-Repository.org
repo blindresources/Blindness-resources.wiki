@@ -4,14 +4,11 @@ Within this site, members of the blind community which includes, those who are  
 
 There is a gap in the blindness community which  is  the lack of understanding of what being blind means and the resources available for those of us  who are blind to lead a fulfilling life. This repository is meant to address this gap. The impact will be to reduce the frustration that members of the blind community have when  dealing with and living with the blind lifestyle.
 
-The purpose of this resource is to augment the services provided by your doctor and the rehabilitation services  and not as a replacement.  
+I am blind but not an expert in blindness, and each day I learn about what additional resources are available  to the blind community and will update this site as needed.  
+This site is focused on the resources in the United states.  
+To provide feedback,  please see the "Contact Us" link at the bottom of this page.
 
-This  site is a work in progress and I will be starting up an email list serve soon so those who want to assist have a way to  reach out to me.
-
-I am blind but not an expert in blindness, and each day I learn about what additional resources are available  to the blind community and will update this site as needed.  On this page there are links to describe the mind-set to have when going through this site, a description of what it meant when we say we are blind and national and regional  organizations to serve the blind along with other resources.
-
-Inclusion of any service in this directory is not meant to be taken as an explicit or implicit endorsement of the resource.  The resources on this site are geared towards those who live in the United States.
-
+NOTE: I will be adding additional pages and links for the below items.
 
 [[https://github.com/blindresources/Blindness-resources/wiki/Mind-Set][Mind Set]]
 Going through this site may be overwhelming and the information on this page is meant to help users of this site maintain a positive attitude.  In the end it is your choice on how to react to being blind.  
@@ -33,3 +30,6 @@ When in the blindness community there is an alphabet  soup of acronyms to learn 
 
 Education / Entertainment / Shopping 
 Provides resources for those who want to find alternative sources to augment what the rehabilitation  services provide,  list of sites which have accessible  entertainment along with shopping sites which are geared to those of us who are blind.
+
+Employment 
+Provide resources that help those who are blind to find a job.  The plan is also to see if those of us who are blind will provide there Linked In profile so that those who are newly blinded will see that they have a choice to continue working.
