@@ -22,7 +22,7 @@ Provide a list of items to be aware of when working with organizations that serv
 What does it mean to be blind?
 Blind does not always mean total darkness.  This page will help provide more details on the range of visual acuity that is considered  to put one in the category of being blind.   The information on this page is an over simplification of what it is meant to be blind.  For the legal definition, work with your eye doctor.  
 
-National Organizations 
+[National Resources](https://github.com/blindresources/Blindness-resources/wiki/National-Blind-Organizations-in-the-United-States)
 A list of  organizations that provide support, social, advocacy and outdoor/ sports   activities to those living in the United States.  Some of these organizations may have  affiliates in different states and regions.
 
 Local and Regional Organizations 
