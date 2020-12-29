@@ -16,7 +16,7 @@ Inclusion of any service in this directory is not meant to be taken as an explic
 [[https://github.com/blindresources/Blindness-resources/wiki/Mind-Set][Mind Set]]
 Going through this site may be overwhelming and the information on this page is meant to help users of this site maintain a positive attitude.  In the end it is your choice on how to react to being blind.  
 
-What to watch out for
+[[https://github.com/blindresources/Blindness-resources/wiki/What-to-watch-out-for][What to Watch Out For ]]
 Provide a list of items to be aware of when working with organizations that serve the blind.
 
 [[https://github.com/blindresources/Blindness-resources/wiki/What-does-it-Mean-to-be-Blind][What Does it Mean to be Blind?]]
