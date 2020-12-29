@@ -2,6 +2,14 @@ For those who are newly blinded and also for us who have been blind for some tim
 
 1. When dealing with members of the rehabilitation services, some of them may belong to a national organization and they may push you in a direction based on that organizations philosophy.  I am not saying this is a bad thing  but that you need to be  aware  that this may occur.
 
-2. When dealing with research organizations,  make sure that hope is not used to mask  despair.  That is do not use the promise of a cure to become a test  subject or put your life on hold.
+2. When dealing with research organizations,  make sure that hope is not used to mask  despair.  That is do not use the promise of a cure to become a test  subject or put your life on hold.  Being blind is not a problem but an obstacle that many have overcome.
 
 3. When dealing with national organizations, make sure to do some research and understand their philosophy.  Sometimes the only way to understand the philosophy is to join but you need to stand your ground if you do not agree with the direction they are pushing you into.
+
+4. understand  what main streaming is.  This is when someone who is blind goes to school with non-blind students.  The other option is to go to a school designed for the blind.  There are advantages and disadvantages to both and this  should be discussed with a rehabilitation counselor.
+
+4. Control how you react when around those who are not blind.  Although this is something you live with, those that are sighted have build in habits that assume those around them are sighted and they may forget that you are blind.  Understand that they are trying but if they are not around  blind people on a regular basis, they  will have trouble remembering that you are blind.  This is not deliberate and snapping on them will not accomplish anything.  As you want them to understand, you must give them the same respect and understand that they are not perfect.
+
+5. Control how you react when asked about your vision loss.  Although you may get this question over and over again,   the person who is asking, this is the first time they asked and  they truly want to understand to be in a better position to assist. It would be good to have a script in place.  If you are total this script would be rather easy, " I see nothing"  But if you have low vision, this will be a bit more tricky.  The script I use is, " My vision is not static. Some days I see better then others and there is no rhyme or reason for this change in ability.  Going from dark to light and  light to dark  screws with my sight to a point where I can be considered total.  And on top of that stress and air quality can affect my vision.  It is complicated and do not fully understand why this occurs" 
+
+6. When people see a news article about a cure for blindness and they want to tell you about it.  Well this is challenging.  I understand they want to help, but you have to avoid smacking them.  use the script, yes I read about this a year ago and it and it does not affect the type of condition I have."   
